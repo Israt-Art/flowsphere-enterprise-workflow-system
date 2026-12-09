@@ -569,9 +569,10 @@ The following screenshots showcase the application's interface and workflow.
 
 
 
+
 ---
 
-# 📚 Project Documentation
+## 📚 Project Documentation
 
 The project includes the following documentation files:
 
@@ -584,7 +585,7 @@ The project includes the following documentation files:
 
 ---
 
-# 🎯 Project Objective
+## 🎯 Project Objective
 
 FlowSpherePro demonstrates a role-based document workflow system using a simple web technology stack.
 
@@ -604,7 +605,7 @@ The project avoids frameworks to keep the implementation straightforward and eas
 
 ---
 
-# 🧠 Architecture Overview
+## 🧠 Architecture Overview
 
 FlowSpherePro follows a simple three-layer architecture:
 
@@ -621,7 +622,7 @@ FlowSpherePro follows a simple three-layer architecture:
 │          BACKEND           │
 │                            │
 │          PHP APIs          │
-│  Authentication & Workflow │
+│ Authentication & Workflow │
 └──────────────┬─────────────┘
                │
                │ mysqli
@@ -641,6 +642,7 @@ Each layer has a specific responsibility:
 - **Frontend:** Displays the interface and handles user interactions.
 - **Backend:** Processes API requests, authentication, authorization, and workflow operations.
 - **Database:** Stores user information, submitted documents, and workflow history.
+
 
 
 
