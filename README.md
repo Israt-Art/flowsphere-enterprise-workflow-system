@@ -577,7 +577,7 @@ The following screenshots showcase the application's interface and workflow.
 The project includes the following documentation files:
 
 | File | Description |
-|---|---|
+| :--- | :--- |
 | 📖 `README.md` | Project overview and setup instructions |
 | 🧪 `TESTING.md` | Manual testing checklist |
 | 🎤 `ARCHITECTURE.md` | Architecture overview and interview preparation |
@@ -611,29 +611,29 @@ FlowSpherePro follows a simple three-layer architecture:
 
 ```text
 ┌────────────────────────────┐
-│          FRONTEND          │
+│ FRONTEND                   │
 │                            │
-│  HTML + CSS + JavaScript   │
+│ HTML + CSS + JavaScript    │
 └──────────────┬─────────────┘
                │
                │ Fetch API
                ▼
 ┌────────────────────────────┐
-│          BACKEND           │
+│ BACKEND                    │
 │                            │
-│          PHP APIs          │
-│ Authentication & Workflow │
+│ PHP APIs                   │
+│ Authentication & Workflow  │
 └──────────────┬─────────────┘
                │
                │ mysqli
                ▼
 ┌────────────────────────────┐
-│          DATABASE          │
+│ DATABASE                   │
 │                            │
-│            MySQL           │
+│ MySQL                      │
 │                            │
-│  users / documents /       │
-│  workflow_history          │
+│ users / documents /        │
+│ workflow_history           │
 └────────────────────────────┘
 ```
 
@@ -642,6 +642,8 @@ Each layer has a specific responsibility:
 - **Frontend:** Displays the interface and handles user interactions.
 - **Backend:** Processes API requests, authentication, authorization, and workflow operations.
 - **Database:** Stores user information, submitted documents, and workflow history.
+
+---
 
 
 
