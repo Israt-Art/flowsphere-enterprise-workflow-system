@@ -569,75 +569,52 @@ The following screenshots showcase the application's interface and workflow.
 
 
 
+
+
+---
+
 ## 📚 Project Documentation
 
 The project includes the following documentation files:
 
 | File | Description |
 |---|---|
-| 📖 `README.md` | Project overview and setup instructions |
-| 🧪 `TESTING.md` | Manual testing checklist |
-| 🏗️ `ARCHITECTURE.md` | System architecture and interview preparation |
-| 🗄️ `database/schema.sql` | Database schema and demo data |
+| README.md | Project overview and setup instructions |
+| TESTING.md | Manual testing checklist |
+| ARCHITECTURE.md | System architecture and interview preparation |
+| database/schema.sql | Database schema and demo data |
 
 ---
 
 ## 🎯 Project Objective
 
-FlowSpherePro demonstrates a role-based document workflow system built using a simple web technology stack.
+FlowSpherePro is a role-based document workflow management system designed to manage document submissions, reviews, and approvals through a structured approval process.
 
-The project covers:
+The main objectives are:
 
-- Authentication and authorization
-- Session management
-- Database operations using prepared statements
-- File uploads and document management
-- Role-based approval workflow
-- Conditional database updates
-- Workflow history tracking
-- Basic web security
-
-The implementation avoids frameworks to keep the system straightforward and easy to understand.
+- Implement secure authentication and authorization.
+- Manage documents and file uploads.
+- Establish a role-based approval workflow.
+- Maintain workflow history and status tracking.
+- Perform database operations securely.
+- Demonstrate basic web security practices.
 
 ---
 
 ## 🧠 Architecture Overview
 
-FlowSpherePro follows a three-layer architecture consisting of the frontend, backend, and database.
+FlowSpherePro uses a three-layer architecture:
 
-```text
-┌────────────────────────────┐
-│          FRONTEND          │
-│                            │
-│    HTML + CSS + JavaScript │
-└──────────────┬─────────────┘
-               │
-               │ Fetch API
-               ▼
-┌────────────────────────────┐
-│          BACKEND           │
-│                            │
-│          PHP APIs          │
-│ Authentication & Workflow  │
-└──────────────┬─────────────┘
-               │
-               │ MySQLi
-               ▼
-┌────────────────────────────┐
-│          DATABASE          │
-│                            │
-│            MySQL           │
-│                            │
-│ users / documents /        │
-│ workflow_history           │
-└────────────────────────────┘
-```
+### 1. Frontend
+HTML, CSS and JavaScript handle the user interface and interactions.
 
-### Layer Responsibilities
+### 2. Backend
+PHP APIs handle authentication, authorization, document processing and workflow operations.
 
-- **Frontend:** Displays the interface and manages user interactions.
-- **Backend:** Handles API requests, authentication, authorization, and workflow operations.
-- **Database:** Stores user information, submitted documents, and workflow history.
+### 3. Database
+MySQL stores user information, documents and workflow history.
+
+
 
 
 
