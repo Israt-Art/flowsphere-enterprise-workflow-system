@@ -564,8 +564,6 @@ The following screenshots showcase the application's interface and workflow.
 ### 9. Final Workflow History
 ![Final Workflow History](screenshots/09-employee-workflow-history-approved.png)
 
-```
-
 
 
 
